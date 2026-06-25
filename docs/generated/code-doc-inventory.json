@@ -1,0 +1,109 @@
+{
+  "counts": {
+    "deployments": 0,
+    "entrypoints": 0,
+    "files": 11,
+    "flows": 0,
+    "frameworks": 0,
+    "interfaces": 0,
+    "manifests": 0,
+    "routes": 0
+  },
+  "deployments": [],
+  "entrypoints": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1074,
+      "suffix": "",
+      "tags": []
+    },
+    {
+      "path": "README.md",
+      "size": 1726,
+      "suffix": ".md",
+      "tags": []
+    },
+    {
+      "path": "SKILL.md",
+      "size": 5421,
+      "suffix": ".md",
+      "tags": []
+    },
+    {
+      "path": "code-docs.yml",
+      "size": 268,
+      "suffix": ".yml",
+      "tags": []
+    },
+    {
+      "path": "examples/workbench-run-example.md",
+      "size": 485,
+      "suffix": ".md",
+      "tags": []
+    },
+    {
+      "path": "examples/workbench-state-example.json",
+      "size": 705,
+      "suffix": ".json",
+      "tags": []
+    },
+    {
+      "path": "scripts/agent_workbench.py",
+      "size": 6285,
+      "suffix": ".py",
+      "tags": []
+    },
+    {
+      "path": "templates/brief.md",
+      "size": 323,
+      "suffix": ".md",
+      "tags": []
+    },
+    {
+      "path": "templates/final-report.md",
+      "size": 125,
+      "suffix": ".md",
+      "tags": []
+    },
+    {
+      "path": "templates/gate-checklist.md",
+      "size": 463,
+      "suffix": ".md",
+      "tags": []
+    },
+    {
+      "path": "templates/workbench-state.json",
+      "size": 382,
+      "suffix": ".json",
+      "tags": []
+    }
+  ],
+  "flows": [],
+  "frameworks": [],
+  "interfaces": [],
+  "manifests": [],
+  "repo": "agent-workbench",
+  "root": ".",
+  "routes": [],
+  "tree": {
+    "LICENSE": null,
+    "README.md": null,
+    "SKILL.md": null,
+    "code-docs.yml": null,
+    "examples": {
+      "workbench-run-example.md": null,
+      "workbench-state-example.json": null
+    },
+    "scripts": {
+      "agent_workbench.py": null
+    },
+    "templates": {
+      "brief.md": null,
+      "final-report.md": null,
+      "gate-checklist.md": null,
+      "workbench-state.json": null
+    }
+  },
+  "truncated": false
+}

@@ -1,0 +1,29 @@
+{
+  "objective": "Ship the next agent-utilization skill repo and update the roadmap.",
+  "status": "running",
+  "lanes": [
+    {
+      "id": "intake",
+      "name": "Intake",
+      "goal": "Confirm target, acceptance criteria, and prior state.",
+      "writes": "none",
+      "status": "done"
+    },
+    {
+      "id": "build",
+      "name": "Build",
+      "goal": "Create skill repo, templates, docs, and examples.",
+      "writes": "agent-workbench repo",
+      "status": "running"
+    },
+    {
+      "id": "review",
+      "name": "Review",
+      "goal": "Check scope, validation, and release readiness.",
+      "writes": "none",
+      "status": "pending"
+    }
+  ],
+  "artifacts": [],
+  "blocked": []
+}
